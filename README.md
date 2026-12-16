@@ -35,10 +35,10 @@ A browser-extension project developed as part of my CS50x final-project work.
 
 *I’m reviewing and documenting the project before featuring a public source-code link here.*
 
-## Learning & Credentials
+## Certifications & Learning
 
 - **CS50 Cybersecurity** — certificate earned
-- **CS50x: Introduction to Computer Science** — coursework completed
+- **CS50x: Introduction to Computer Science** — certificate earned
 - **CCNA** — networking coursework; certification not yet claimed
 
 ## Current Goals

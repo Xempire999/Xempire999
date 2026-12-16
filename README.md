@@ -26,6 +26,17 @@ I’m interested in understanding how systems work, improving their security, an
 
 ## Featured Work
 
+### [NetScout — Python Network Reconnaissance Tool](https://github.com/Xempire999/NetScout)
+A Python-based learning project for basic network reconnaissance on systems I own or am authorised to assess.
+
+- Resolves hostnames and IP addresses.
+- Checks host reachability using ping.
+- Scans a selected set of common TCP ports.
+- Displays likely service names for open ports.
+- Generates timestamped text reports.
+
+**Technologies:** Python, socket programming, TCP/IP, subprocess, file handling.
+
 ### Focus Mode — Chrome Extension
 A browser-extension project developed as part of my CS50x final-project work.
 
